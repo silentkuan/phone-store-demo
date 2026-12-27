@@ -1,0 +1,5 @@
+# Uploaded files are only ever sent as files, never run
+<FilesMatch "\.(php\d?|phtml|phar)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
